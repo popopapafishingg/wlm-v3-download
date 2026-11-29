@@ -4,12 +4,22 @@
 
 ## ダウンロード
 
-このリポジトリの [Releases](https://github.com/popopapafishingg/wlm-v3-download/releases/tag/v3-rc5d-p1249063214) から、次の ZIP をダウンロードしてください。ログインは不要です。
+このリポジトリの [Releases](https://github.com/popopapafishingg/wlm-v3-download/releases/tag/v3-rc5f-p1249063214) から、次の ZIP をダウンロードしてください。ログインは不要です。
 
-- ファイル名: `WLM_V3_PC_ShippingSlip_p1249063214_rc5d.zip`
-- SHA256: `295fcf652956f34a8c7678bbeb71b2f431fe3f8782b86512c6c86ebbe1d968ea`
-- サイズ: 291,009,085 バイト
-- 直接ダウンロード: https://github.com/popopapafishingg/wlm-v3-download/releases/download/v3-rc5d-p1249063214/WLM_V3_PC_ShippingSlip_p1249063214_rc5d.zip
+- ファイル名: `WLM_V3_PC_ShippingSlip_p1249063214_rc5f.zip`
+- SHA256: `61147bc2847d86a6fce4bd122216f9c80e146cd5b6e2d3c01ca7113325c1ca93`
+- サイズ: 291,009,960 バイト
+- 直接ダウンロード: https://github.com/popopapafishingg/wlm-v3-download/releases/download/v3-rc5f-p1249063214/WLM_V3_PC_ShippingSlip_p1249063214_rc5f.zip
+
+メールの受信は POP3 + SMTP を使います。IMAP 受信には対応していません。
+
+検証状況:
+
+- ZIP展開: 独立QA PASS
+- テストメールの基本操作: 検証済み
+- 佐川プレビュー・PDF: 検証済み
+- 紙の送り状印刷: 未検証
+- 実メールアカウントの送受信: 未検証
 
 1. Releases を開きます。
 2. 上記の ZIP を保存します。
